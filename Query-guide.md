@@ -3,15 +3,15 @@
 Start by choosing a [namespace](Games-and-collections) and discovering its
 collections. Then choose an operation.
 
-| Operation | Dart and TypeScript | Python |
-| --- | --- | --- |
-| Discover collections | `listCollections` | `list_collections` |
-| Retrieve records | `getRecords` | `get_records` |
-| Count matching records | `countRecords` | `count_records` |
+| Operation | Dart, TypeScript, Kotlin, Swift and PHP | Python and Rust | Go |
+| --- | --- | --- | --- |
+| Discover collections | `listCollections` | `list_collections` | `ListCollections` |
+| Retrieve records | `getRecords` | `get_records` | `GetRecords` |
+| Count matching records | `countRecords` | `count_records` | `CountRecords` |
 
 Each call takes a service ID and namespace. Retrieval and counting also take
-a collection name and an optional map of string filters. TypeScript uses a
-request object. Dart uses named arguments. Python uses keyword arguments.
+a collection name and an optional map of string filters. See your
+[SDK reference](SDK-reference) for exact signatures and options.
 
 ## Retrieve a specific record
 

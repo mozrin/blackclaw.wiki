@@ -30,7 +30,7 @@ The SDKs preserve collection records as JSON objects. Treat identifiers as
 opaque, since Census can return numeric-looking identifiers as strings.
 Collection-specific schemas and field meanings are defined by the upstream
 service. The SDKs cover JSON collection discovery, retrieval, and counts within
-the scopes in the [contract](https://github.com/mozrin/blackclaw/blob/3113bd2c9e8578ecd1fc1c2a469ca733306dc8a5/openapi/census.yaml).
+the scopes in the [contract](https://github.com/mozrin/blackclaw/blob/a69a41cd9580387666ec471b96379ced10280445/openapi/census.yaml).
 For other interfaces such as event streaming, images, or XML, see the
 [Daybreak documentation](https://census.daybreakgames.com/).
 
