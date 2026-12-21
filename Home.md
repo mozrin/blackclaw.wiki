@@ -1,7 +1,6 @@
 # Blackclaw
 
-Blackclaw provides eight generated clients for
-Daybreak Census. Use it to discover collections, fetch matching game records,
+Blackclaw provides read-only SDKs for Daybreak Census. Use it to discover collections, fetch matching game records,
 and count matches where Census supports counting.
 
 | Start here | What you'll find |
@@ -12,8 +11,8 @@ and count matches where Census supports counting.
 | [Query guide](Query-guide) | Find collections, filter records, project fields, paginate, and count |
 | [Troubleshooting](Troubleshooting) | Diagnose throttling, empty results, and upstream errors |
 
-All eight SDKs are generated from the same
-[OpenAPI contract](https://github.com/mozrin/blackclaw/blob/a69a41cd9580387666ec471b96379ced10280445/openapi/census.yaml).
+The SDKs share the same
+[OpenAPI contract](https://github.com/mozrin/blackclaw/blob/98d31e3f86c43a87c1a42443579146cb001dcefd/openapi/census.yaml).
 Start with a versioned namespace from the coverage table, then discover the
 collections actually available for that namespace.
 

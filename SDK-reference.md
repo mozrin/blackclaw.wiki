@@ -13,11 +13,16 @@ operations, argument names, response types, and runtime error behavior.
 | Kotlin with OkHttp | [Kotlin](SDK-kotlin) |
 | Swift with URLSession | [Swift](SDK-swift) |
 | PHP with Guzzle | [PHP](SDK-php) |
+| C | [Example and setup](Quickstart#c-with-libcurl) |
+| C++ | [Example and setup](Quickstart#c-with-cmake) |
+| C# | [Example and setup](Quickstart#c-with-net) |
+| VB.NET | [Example and setup](Quickstart#vbnet) |
+| GDScript | [Example and setup](Quickstart#gdscript) |
 
 ## Common request fields
 
 All clients call Daybreak directly and use the same
-[OpenAPI contract](https://github.com/mozrin/blackclaw/blob/a69a41cd9580387666ec471b96379ced10280445/openapi/census.yaml).
+[OpenAPI contract](https://github.com/mozrin/blackclaw/blob/98d31e3f86c43a87c1a42443579146cb001dcefd/openapi/census.yaml).
 Use [Quickstart](Quickstart) to get the reference revision and run an example.
 
 | Field | Meaning |
