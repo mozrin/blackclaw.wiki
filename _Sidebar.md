@@ -1,4 +1,4 @@
-![Blackclaw logo](blackclaw-icon.png)
+![Blackclaw logo](https://raw.githubusercontent.com/mozrin/blackclaw/develop/assets/logo.png)
 
 - [Home](Home)
 - [Quickstart](Quickstart)
