@@ -6,7 +6,7 @@ and count matches where Census supports counting.
 | Start here | What you'll find |
 | --- | --- |
 | [Quickstart](Quickstart) | Install your SDK from source and run your first query |
-| [Godot Census browser](https://github.com/mozrin/blackclaw/blob/e66638fe720aced961a0e90f40558c1d822460c6/app/README.md) | Use the mobile Census browser and learn how to run, export and verify it |
+| [Godot Census browser](https://github.com/mozrin/blackclaw/blob/3bfd897266b338a231b581c85c2ffda66c29c393/app/README.md) | Use the mobile Census browser and learn how to run, export and verify it |
 | [SDK reference](SDK-reference) | Look up operations, API options, response models, and errors for your language |
 | [Games and collections](Games-and-collections) | Coverage across EverQuest II, PlanetSide 2, DC Universe Online, and Magic: The Gathering Online |
 | [Query guide](Query-guide) | Find collections, filter records, project fields, paginate, and count |
